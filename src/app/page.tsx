@@ -128,7 +128,7 @@ export default function Home(): JSX.Element {
                   </span>
                   <ul className="flex flex-wrap gap-x-3 text-base font-light opacity-70">
                     {project.stack.map((tag) => (
-                      <li key={tag}>{tag}</li>
+                      <li key={tag}>#{tag}</li>
                     ))}
                   </ul>
                   <span className="pr-8 text-lg">{project.tagline}</span>

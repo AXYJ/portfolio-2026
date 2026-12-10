@@ -13,8 +13,8 @@ export const museek: ProjectDetail = {
   },
   links: [
     { label: "Voir le site", href: "https://museek.xiao-web.com" },
-    { label: "Article technique (EN)", href: "https://museek.hashnode.dev/building-a-multiplayer-music-quiz-where-everyone-brings-their-own-playlist-next-js-socket-io"},
     { label: "Code source", href: "https://github.com/AXYJ/museek" },
+    { label: "Article technique (EN)", href: "https://museek.hashnode.dev/building-a-multiplayer-music-quiz-where-everyone-brings-their-own-playlist-next-js-socket-io"},
   ],
   facts: {
     role: "Projet personnel : design, front-end et back-end",
