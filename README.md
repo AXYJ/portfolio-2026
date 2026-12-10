@@ -112,6 +112,7 @@ Ajoutez un objet au tableau `projects` dans [`src/lib/projects.ts`](src/lib/proj
 | `npm run start` | Démarre le serveur en mode production (après un build). |
 | `npm run lint` | Analyse le code avec ESLint pour détecter les erreurs. |
 | `npm run format` | Formate l'ensemble des fichiers sources avec Prettier. |
+| `npm run indexnow` | Signale les URLs du sitemap à Bing via IndexNow (aussi lancé automatiquement par GitHub Actions après chaque push sur `main`). |
 
 ---
 

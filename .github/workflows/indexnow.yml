@@ -1,0 +1,27 @@
+name: IndexNow
+
+# Après chaque push sur main (donc chaque déploiement Hostinger), on prévient
+# Bing via IndexNow que les pages du sitemap sont à recrawler.
+# Lançable aussi à la main depuis l'onglet Actions.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/**"
+      - "public/**"
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      # Laisse le temps au déploiement de se terminer avant de signaler les URLs.
+      - name: Attendre le déploiement
+        if: github.event_name == 'push'
+        run: sleep 300
+      - name: Envoyer les URLs à IndexNow
+        run: node scripts/indexnow.mjs
