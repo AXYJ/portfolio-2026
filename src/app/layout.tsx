@@ -44,21 +44,36 @@ export const metadata: Metadata = {
   },
 };
 
+// Schéma Person : présent sur toutes les pages, les pages projet y renvoient par son @id
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://xiao-web.com/#person",
   name: "Alex Xiao",
   url: "https://xiao-web.com",
-  jobTitle: "Développeur Web & Web Designer",
+  jobTitle: "Développeur front-end",
+  description:
+    "Développeur front-end junior basé à Bruxelles, à la recherche d'un CDI en agence web.",
   address: {
     "@type": "PostalAddress",
     addressLocality: "Bruxelles",
     addressCountry: "BE",
   },
+  knowsAbout: [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Tailwind CSS",
+    "Node.js",
+    "Socket.io",
+    "Accessibilité web",
+    "Figma",
+  ],
   knowsLanguage: ["fr", "en"],
   sameAs: [
-    "https://github.com/AXYJ",
     "https://www.linkedin.com/in/alex-xiao-web",
+    "https://github.com/AXYJ",
   ],
 };
 
