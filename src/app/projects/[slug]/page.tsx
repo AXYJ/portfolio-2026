@@ -62,8 +62,28 @@ export default async function Project({ params }: Props): Promise<JSX.Element> {
   // Wraps around: the last project links back to the first one
   const next = projectDetails[(index + 1) % projectDetails.length];
 
+  // Schéma SoftwareApplication : l'auteur renvoie au schéma Person du layout
+  const liveUrl = project.links.find((l) => l.label === "Voir le site")?.href;
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    name: project.title,
+    description: project.tagline,
+    url: liveUrl ?? `https://xiao-web.com/projects/${project.slug}`,
+    image: `https://xiao-web.com${project.cover.src}`,
+    applicationCategory: "GameApplication",
+    operatingSystem: "Web",
+    inLanguage: "fr",
+    isAccessibleForFree: true,
+    author: { "@id": "https://xiao-web.com/#person" },
+  };
+
   return (
     <main className="mx-auto flex w-full flex-1 flex-col items-center bg-(--white) sm:items-start">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <Reveal />
       <Grain />
       <div className="relative h-24 w-full animate-fade-in overflow-hidden">
