@@ -1,0 +1,21 @@
+# Alex Xiao — Développeur front-end
+
+> Développeur front-end basé à Bruxelles, à la recherche d'un CDI en agence web. Je conçois des interfaces web soignées, accessibles et performantes.
+
+Langues : français (natif), anglais (professionnel).
+
+## Projets
+
+- [Museek](https://xiao-web.com/projects/museek) : blind test multijoueur en ligne. On y importe ses playlists Spotify, Deezer ou Apple Music pour jouer avec. Next.js + Socket.io.
+- [Rituels](https://xiao-web.com/projects/rituels) : mon TFE, un jeu de cartes multijoueur en ligne dont il faut deviner les règles en jouant. Next.js + Socket.io.
+
+## Démos en ligne
+
+- [Museek](https://museek.xiao-web.com)
+- [Rituels](https://rituels.xiao-web.com)
+
+## Contact
+
+- [Site et formulaire de contact](https://xiao-web.com)
+- [GitHub](https://github.com/AXYJ)
+- [LinkedIn](https://www.linkedin.com/in/alex-xiao-web)
